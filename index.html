@@ -1,0 +1,1216 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>twnk中国帅免费观看_视频内容分类_社区动态与观看指南</title>
+<meta name="description" content="twnk中国帅免费观看视频品牌首页，聚合视频分类导航、精选作品、最新更新、深度解析与社区评论，适合关注视频内容分类与选片参考的观众浏览。">
+<meta name="keywords" content="视频分类导航,精选视频推荐,观看指南,社区评论,最新更新">
+<style>
+:root{
+  --bg:#0f1117;
+  --bg2:#151823;
+  --panel:#1b1f2c;
+  --panel2:#222738;
+  --line:#2c3346;
+  --text:#e9ecf4;
+  --muted:#9aa3b8;
+  --dim:#6f7890;
+  --brand:#ff5c4d;
+  --brand2:#ffb02e;
+  --accent:#4dd6ff;
+  --ok:#3ddc97;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ann-h:44px;
+  --head-h:66px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);background:var(--bg);color:var(--text);
+  line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding-left:1.15em}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* ---------- 吸顶公告条 ---------- */
+.announce{
+  position:sticky;top:0;z-index:60;height:var(--ann-h);
+  display:flex;align-items:center;gap:10px;
+  background:linear-gradient(90deg,#3a1d1a,#241a2b 55%,#1a2333);
+  border-bottom:1px solid var(--line);
+  font-size:13px;color:#ffd9d3;
+  padding:0 16px;overflow:hidden;
+}
+.announce .dot{width:7px;height:7px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(255,92,77,.18);flex:0 0 auto}
+.announce .txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.announce .txt b{color:#fff}
+.announce .anchor{margin-left:auto;color:var(--brand2);white-space:nowrap;flex:0 0 auto;font-weight:600}
+.announce .anchor:hover{text-decoration:underline}
+
+/* ---------- 吸顶页头 ---------- */
+.site-head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  background:rgba(15,17,23,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:1360px;margin:0 auto;padding:0 20px;height:var(--head-h);
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand-mark{width:36px;height:36px;flex:0 0 auto}
+.brand-text{font-weight:800;font-size:17px;letter-spacing:.3px;white-space:nowrap}
+.brand-text span{display:block;font-size:10px;font-weight:500;color:var(--dim);letter-spacing:1.6px}
+.nav-main{display:flex;align-items:center;gap:4px;flex:1 1 auto;overflow-x:auto;scrollbar-width:none}
+.nav-main::-webkit-scrollbar{display:none}
+.nav-main a{padding:7px 11px;border-radius:8px;font-size:14px;color:var(--muted);white-space:nowrap;transition:.18s}
+.nav-main a:hover{color:var(--text);background:var(--panel)}
+.head-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.search-box{display:flex;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 12px}
+.search-box input{
+  background:transparent;border:0;color:var(--text);font-size:13px;width:130px;outline:none;font-family:inherit;
+}
+.search-box input::placeholder{color:var(--dim)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;font-size:12px;padding:5px 12px;border-radius:999px;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:#ff7365}
+.btn-ghost{
+  border:1px solid var(--line);background:transparent;color:var(--muted);
+  padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;
+}
+.btn-ghost:hover{color:var(--text);border-color:#3e4762}
+.menu-toggle{display:none}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 82% -10%,rgba(255,92,77,.20),transparent 62%),
+    radial-gradient(700px 340px at 8% 10%,rgba(77,214,255,.13),transparent 60%),
+    linear-gradient(180deg,#131722,#0f1117 88%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1360px;margin:0 auto;padding:56px 20px 58px;
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:1px;
+  color:var(--brand2);border:1px solid rgba(255,176,46,.35);background:rgba(255,176,46,.08);
+  padding:5px 12px;border-radius:999px;margin-bottom:18px;
+}
+.hero h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:-.5px}
+.hero h1 em{
+  font-style:normal;background:linear-gradient(92deg,var(--brand),var(--brand2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-desc{margin-top:18px;color:var(--muted);font-size:15.5px;max-width:540px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:26px}
+.hero-meta div{font-size:12px;color:var(--dim)}
+.hero-meta strong{display:block;font-size:21px;color:var(--text);font-weight:800;letter-spacing:-.3px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;
+  background:linear-gradient(92deg,var(--brand),#ff8a4d);color:#fff;font-weight:700;font-size:14.5px;
+  padding:12px 24px;border-radius:999px;box-shadow:0 8px 22px rgba(255,92,77,.28);
+}
+.btn-primary:hover{filter:brightness(1.07)}
+.btn-secondary{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid var(--line);color:var(--text);font-weight:600;font-size:14.5px;
+  padding:12px 24px;border-radius:999px;background:var(--panel);
+}
+.btn-secondary:hover{border-color:#3e4762;background:var(--panel2)}
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.45))}
+.hero-badge{
+  position:absolute;background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:9px 14px;font-size:12px;color:var(--muted);box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:7px;
+}
+.hero-badge b{color:var(--text);font-size:13px}
+.hero-badge.b1{top:6%;left:-4%}
+.hero-badge.b2{bottom:10%;right:-2%}
+.hero-badge .pin{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(61,220,151,.16)}
+
+/* ---------- 布局 ---------- */
+.layout{
+  max-width:1360px;margin:0 auto;padding:0 20px 80px;
+  display:grid;grid-template-columns:186px minmax(0,1fr) 262px;gap:28px;
+  align-items:start;
+}
+.sidebar{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px)}
+.side-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:18px}
+.side-title{font-size:12px;letter-spacing:1.4px;color:var(--dim);font-weight:700;margin-bottom:12px}
+.chan-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:2px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 10px;border-radius:8px;font-size:14px;color:var(--muted);
+}
+.chan-list a:hover{background:var(--panel2);color:var(--text)}
+.chan-list a .cnt{font-size:11px;color:var(--dim);font-variant-numeric:tabular-nums}
+.hot-list{list-style:none;padding:0;margin:0;counter-reset:h}
+.hot-list li{counter-increment:h;display:flex;gap:9px;padding:7px 0;font-size:13.5px;border-bottom:1px dashed rgba(44,51,70,.7)}
+.hot-list li:last-child{border-bottom:0}
+.hot-list li::before{
+  content:counter(h);flex:0 0 18px;height:18px;border-radius:5px;background:var(--panel2);
+  color:var(--dim);font-size:11px;font-weight:700;display:grid;place-items:center;margin-top:3px;
+}
+.hot-list li:nth-child(1)::before,.hot-list li:nth-child(2)::before,.hot-list li:nth-child(3)::before{
+  background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;
+}
+.hot-list a:hover{color:var(--brand2)}
+.side-note{font-size:12px;color:var(--dim);line-height:1.7}
+.main{min-width:0}
+
+/* ---------- 通用板块 ---------- */
+.section{margin-top:44px;scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 18px)}
+.section:first-child{margin-top:36px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head h2{font-size:21px;letter-spacing:-.2px;display:flex;align-items:center;gap:10px}
+.sec-head h2::before{content:"";width:4px;height:19px;border-radius:2px;background:linear-gradient(180deg,var(--brand),var(--brand2))}
+.sec-head .sub{font-size:13px;color:var(--dim)}
+.sec-more{font-size:13px;color:var(--brand2);font-weight:600}
+.sec-more:hover{text-decoration:underline}
+
+/* 概览 */
+.overview{
+  background:linear-gradient(160deg,var(--panel),#171b27);
+  border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;
+}
+.overview p{color:#c3cadb;font-size:15px;margin-bottom:14px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--text)}
+.overview .hl{color:var(--brand2);font-weight:600}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{transform:translateY(-3px);border-color:#3d465f;box-shadow:var(--shadow)}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel2)}
+.card-cover img{width:100%;height:100%;object-fit:cover}
+.card-cover .type{
+  position:absolute;top:10px;left:10px;font-size:11px;font-weight:700;
+  background:rgba(15,17,23,.82);border:1px solid rgba(255,255,255,.14);
+  color:#fff;padding:3px 9px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-cover .score{
+  position:absolute;bottom:10px;right:10px;font-size:12px;font-weight:800;
+  color:#fff;background:linear-gradient(92deg,var(--brand),#ff8a4d);
+  padding:3px 9px;border-radius:999px;
+}
+.card-body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15.5px;line-height:1.45}
+.card-body h3 a:hover{color:var(--brand2)}
+.card-body .desc{font-size:13px;color:var(--muted);line-height:1.65;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:11px;color:#a8b3cc;background:var(--panel2);border:1px solid var(--line);padding:2px 8px;border-radius:999px;white-space:nowrap}
+.card-foot{display:flex;align-items:center;justify-content:space-between;font-size:11.5px;color:var(--dim);border-top:1px solid var(--line);padding-top:9px}
+.card-foot .heat{color:var(--brand2);font-weight:700}
+
+/* 最新更新 */
+.update-list{list-style:none;padding:0;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.update-list li{display:flex;gap:14px;align-items:flex-start;padding:13px 18px;border-bottom:1px solid var(--line)}
+.update-list li:last-child{border-bottom:0}
+.update-list li:hover{background:var(--panel2)}
+.update-list .time{
+  flex:0 0 64px;font-size:11.5px;color:var(--dim);font-variant-numeric:tabular-nums;padding-top:2px;
+}
+.update-list .info{min-width:0;flex:1}
+.update-list .info b{font-size:14.5px;font-weight:700}
+.update-list .info b a:hover{color:var(--brand2)}
+.update-list .info p{font-size:13px;color:var(--muted);margin-top:2px}
+.update-list .flag{
+  flex:0 0 auto;font-size:11px;font-weight:700;padding:2px 9px;border-radius:999px;
+  background:rgba(61,220,151,.12);color:var(--ok);border:1px solid rgba(61,220,151,.28);margin-top:2px;
+}
+.update-list .flag.new{background:rgba(255,92,77,.12);color:#ff8e83;border-color:rgba(255,92,77,.3)}
+.update-list .flag.live{background:rgba(77,214,255,.12);color:var(--accent);border-color:rgba(77,214,255,.3)}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat-item{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:15px 14px;transition:.18s;display:flex;flex-direction:column;gap:4px;
+}
+.cat-item:hover{border-color:var(--brand);background:var(--panel2)}
+.cat-item b{font-size:14.5px}
+.cat-item span{font-size:12px;color:var(--dim)}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 30px;
+}
+.article h3{font-size:17px;margin-top:24px;margin-bottom:10px;color:var(--text)}
+.article h3:first-of-type{margin-top:0}
+.article h3::before{content:"§ ";color:var(--brand);font-weight:800}
+.article p{font-size:14.5px;color:#c3cadb;margin-bottom:12px}
+.article ul{margin:0 0 14px;font-size:14.5px;color:#c3cadb}
+.article li{margin-bottom:5px}
+.article .cmp{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);
+  border-radius:var(--radius-sm);overflow:hidden;margin:16px 0;
+}
+.article .cmp>div{padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.article .cmp>div:nth-child(2n){border-right:0}
+.article .cmp>div:nth-last-child(-n+2){border-bottom:0}
+.article .cmp dt,.article .cmp b{font-size:13px;color:var(--brand2);display:block;margin-bottom:4px}
+.article .cmp dd,.article .cmp span{margin:0;font-size:13.5px;color:var(--muted)}
+.article .cmp>div:first-child,.article .cmp>div:nth-child(2){background:#1e2331}
+blockquote.quote{
+  margin:18px 0;padding:16px 20px;border-left:3px solid var(--brand);
+  background:#1c2130;border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  font-size:14.5px;color:#d3d9e8;
+}
+blockquote.quote cite{display:block;font-style:normal;font-size:12px;color:var(--dim);margin-top:8px}
+
+/* 观看路径步骤 */
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 18px 20px;
+  position:relative;display:flex;gap:14px;
+}
+.step .num{
+  flex:0 0 30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;font-weight:800;font-size:14px;
+}
+.step h3{font-size:14.5px;margin-bottom:6px}
+.step p{font-size:13px;color:var(--muted);line-height:1.65}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:10px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:14px 18px;font-size:14.5px;font-weight:600;list-style:none;
+  display:flex;align-items:center;gap:10px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";flex:0 0 20px;height:20px;border-radius:6px;display:grid;place-items:center;
+  background:var(--panel2);color:var(--brand2);font-size:14px;font-weight:800;transition:.2s;
+}
+.faq details[open] summary::before{content:"−";background:var(--brand);color:#fff}
+.faq details[open] summary{color:var(--brand2)}
+.faq .ans{padding:0 18px 16px 48px;font-size:13.8px;color:var(--muted);line-height:1.75}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);padding:14px 16px}
+.cmt-head{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
+  font-size:12px;font-weight:800;color:#fff;flex:0 0 auto;
+}
+.cmt-head .who{font-size:13px;font-weight:700}
+.cmt-head .when{margin-left:auto;font-size:11px;color:var(--dim)}
+.cmt p{font-size:13.3px;color:#c3cadb;line-height:1.7}
+.cmt .on{color:var(--brand2);font-weight:600}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:12px}
+.news-item{
+  display:flex;gap:16px;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:14px;transition:.18s;
+}
+.news-item:hover{border-color:#3d465f}
+.news-item img{width:118px;height:80px;object-fit:cover;border-radius:var(--radius-sm);flex:0 0 auto}
+.news-item .nbody{min-width:0}
+.news-item h3{font-size:14.5px;margin-bottom:5px}
+.news-item h3 a:hover{color:var(--brand2)}
+.news-item p{font-size:13px;color:var(--muted);line-height:1.6}
+.news-item .date{font-size:11.5px;color:var(--dim);margin-top:6px;display:block}
+
+/* 相关推荐 */
+.rec-cloud{display:flex;flex-wrap:wrap;gap:9px}
+.rec-cloud a{
+  font-size:13px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);
+  background:var(--panel);color:#b7c0d4;transition:.18s;
+}
+.rec-cloud a:hover{border-color:var(--brand);color:var(--brand2);background:var(--panel2)}
+
+/* 榜单时间线 */
+.chart{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.chart-row{
+  display:grid;grid-template-columns:34px minmax(0,1.5fr) minmax(0,1fr) 76px 62px;
+  gap:12px;align-items:center;padding:12px 18px;border-bottom:1px solid var(--line);font-size:13.5px;
+}
+.chart-row:last-child{border-bottom:0}
+.chart-row.head{background:var(--panel2);color:var(--dim);font-size:11.5px;letter-spacing:.6px;font-weight:700}
+.chart-row .rk{font-weight:800;color:var(--dim);font-variant-numeric:tabular-nums}
+.chart-row:nth-child(2) .rk,.chart-row:nth-child(3) .rk,.chart-row:nth-child(4) .rk{color:var(--brand2)}
+.chart-row .nm{font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chart-row .nm:hover{color:var(--brand2)}
+.chart-row .tp{color:var(--muted);font-size:12.5px}
+.chart-row .up{color:var(--ok);font-size:12px;font-weight:700}
+.chart-row .sc{text-align:right;font-weight:800;color:var(--brand2);font-variant-numeric:tabular-nums}
+.timeline{position:relative;padding-left:22px;margin-top:6px}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline .tl{position:relative;padding:0 0 18px 0}
+.timeline .tl::before{
+  content:"";position:absolute;left:-22px;top:7px;width:10px;height:10px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--brand);
+}
+.timeline .tl b{font-size:14px;display:block}
+.timeline .tl span{font-size:12px;color:var(--dim);display:block;margin-bottom:3px}
+.timeline .tl p{font-size:13px;color:var(--muted)}
+
+/* 筛选条 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.filter-bar button{
+  border:1px solid var(--line);background:var(--panel);color:var(--muted);
+  padding:6px 14px;border-radius:999px;font-size:13px;cursor:pointer;transition:.18s;
+}
+.filter-bar button:hover{color:var(--text);border-color:#3e4762}
+.filter-bar button[aria-pressed="true"]{background:linear-gradient(92deg,var(--brand),#ff8a4d);color:#fff;border-color:transparent;font-weight:700}
+.empty-note{
+  display:none;padding:22px;text-align:center;color:var(--dim);font-size:13.5px;
+  border:1px dashed var(--line);border-radius:var(--radius);margin-top:6px;
+}
+.empty-note.show{display:block}
+.search-hint{
+  display:none;background:rgba(255,176,46,.08);border:1px solid rgba(255,176,46,.3);
+  border-radius:var(--radius-sm);padding:10px 14px;font-size:13px;color:var(--brand2);margin-bottom:16px;
+}
+.search-hint.show{display:block}
+
+/* 页尾 */
+.site-foot{background:#0b0d13;border-top:1px solid var(--line);margin-top:20px}
+.foot-inner{max-width:1360px;margin:0 auto;padding:46px 20px 26px}
+.foot-top{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,.8fr));gap:32px}
+.foot-brand .brand{margin-bottom:12px}
+.foot-brand p{font-size:13px;color:var(--dim);line-height:1.75;max-width:340px}
+.foot-col h4{font-size:13px;color:var(--text);margin-bottom:12px;letter-spacing:.4px}
+.foot-col ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.foot-col a{font-size:13px;color:var(--muted)}
+.foot-col a:hover{color:var(--brand2)}
+.foot-bottom{
+  margin-top:34px;padding-top:18px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:12px;color:var(--dim);
+}
+.foot-bottom .disclaimer{max-width:640px;line-height:1.7}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:50;
+  width:42px;height:42px;border-radius:50%;border:1px solid var(--line);
+  background:var(--panel);color:var(--muted);font-size:16px;cursor:pointer;
+  display:grid;place-items:center;box-shadow:var(--shadow);
+}
+.to-top:hover{color:var(--text);border-color:#3e4762}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 262px;gap:24px}
+  .sidebar-left{display:none}
+  .hero-inner{grid-template-columns:1fr;gap:30px;padding:44px 20px}
+  .hero-visual{max-width:520px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .foot-top{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:740px){
+  :root{--ann-h:40px;--head-h:60px}
+  .head-inner{padding:0 14px;gap:10px}
+  .nav-main{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg2);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 14px;gap:2px;max-height:60vh;overflow-y:auto}
+  .nav-main.open{display:flex}
+  .nav-main a{padding:11px 12px;border-radius:8px;font-size:14.5px}
+  .menu-toggle{display:grid;place-items:center;width:38px;height:38px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;font-size:16px}
+  .head-actions .search-box input{width:92px}
+  .head-actions .btn-ghost{display:none}
+  .layout{grid-template-columns:minmax(0,1fr);padding:0 14px 60px;gap:0}
+  .sidebar{position:static;margin-top:34px}
+  .hero-inner{padding:34px 14px 40px}
+  .hero-meta{gap:16px}
+  .hero-meta strong{font-size:18px}
+  .hero-badge{display:none}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .article{padding:20px 18px}
+  .article .cmp{grid-template-columns:1fr}
+  .article .cmp>div{border-right:0}
+  .article .cmp>div:nth-last-child(2){border-bottom:1px solid var(--line)}
+  .steps{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+  .faq .ans{padding-left:18px}
+  .update-list li{padding:12px 14px;gap:10px}
+  .update-list .time{flex-basis:52px;font-size:11px}
+  .update-list .flag{display:none}
+  .news-item img{width:88px;height:66px}
+  .chart-row{grid-template-columns:26px minmax(0,1.4fr) 64px;gap:9px;padding:11px 14px;font-size:13px}
+  .chart-row .tp,.chart-row .up{display:none}
+  .foot-top{grid-template-columns:1fr;gap:24px}
+  .foot-inner{padding:36px 16px 22px}
+  .overview{padding:20px 18px}
+  .to-top{right:12px;bottom:12px;width:38px;height:38px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce" role="region" aria-label="站点公告">
+  <span class="dot" aria-hidden="true"></span>
+  <span class="txt">本周新增 <b>36 条</b> 视频条目 · 「纪录片」频道新增《城市夜行》第 2 季 · 社区票选年度片单开放提名</span>
+  <a class="anchor" href="#updates">查看更新 →</a>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="#top" aria-label="twnk中国帅免费观看 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="bg1" x1="0" y1="0" x2="40" y2="40">
+            <stop offset="0" stop-color="#ff5c4d"/><stop offset="1" stop-color="#ffb02e"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="36" height="36" rx="11" fill="url(#bg1)"/>
+        <path d="M16 13.5v13l11-6.5-11-6.5z" fill="#0f1117"/>
+        <circle cx="31" cy="9" r="3" fill="#0f1117" opacity=".55"/>
+      </svg>
+      <span class="brand-text">twnk中国帅免费观看<span>VIDEO · 中文视频目录</span></span>
+    </a>
+    <nav class="nav-main" id="navMain" aria-label="主导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">精选作品</a>
+      <a href="#updates">最新更新</a>
+      <a href="#categories">分类入口</a>
+      <a href="#analysis">深度解析</a>
+      <a href="#guide">观看路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">社区评论</a>
+      <a href="#chart">热门榜单</a>
+    </nav>
+    <div class="head-actions">
+      <div class="search-box" role="search">
+        <input id="siteSearch" type="search" placeholder="搜索条目 / 类型" aria-label="站内搜索条目或类型">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="btn-ghost" type="button" id="favBtn">收藏夹</button>
+      <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="navMain" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-eyebrow">视频目录 · 社区共建 · 2026 冬季版</span>
+        <h1>twnk中国帅免费观看</h1>
+        <p class="hero-desc">一个面向中文观众的视频内容目录：按纪录片、剧情短片、综艺、动画、访谈、生活纪实等方向归档条目，每条都写明时长、更新节奏、看点与社区评分，方便你在投入时间之前先判断值不值得看。</p>
+        <div class="hero-meta">
+          <div><strong>1,284</strong>已收录条目</div>
+          <div><strong>36</strong>本周新增</div>
+          <div><strong>9</strong>内容频道</div>
+          <div><strong>4.6</strong>社区均分</div>
+        </div>
+        <div class="hero-cta">
+          <a class="btn-primary" href="#picks">浏览精选条目
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn-secondary" href="#guide">先看观看路径</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <svg viewBox="0 0 520 360" role="img" aria-label="视频目录界面示意图，包含播放窗口、条目列表与评分面板">
+          <defs>
+            <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#243049"/><stop offset="1" stop-color="#171c28"/>
+            </linearGradient>
+            <linearGradient id="ply" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ff5c4d"/><stop offset="1" stop-color="#ffb02e"/>
+            </linearGradient>
+          </defs>
+          <rect x="18" y="26" width="484" height="308" rx="18" fill="#1b1f2c" stroke="#2c3346"/>
+          <rect x="18" y="26" width="484" height="34" rx="18" fill="#222738"/>
+          <rect x="18" y="46" width="484" height="14" fill="#222738"/>
+          <circle cx="40" cy="43" r="4.5" fill="#ff5c4d"/>
+          <circle cx="56" cy="43" r="4.5" fill="#ffb02e"/>
+          <circle cx="72" cy="43" r="4.5" fill="#3ddc97"/>
+          <rect x="38" y="74" width="284" height="168" rx="10" fill="url(#scr)" stroke="#33405c"/>
+          <circle cx="180" cy="158" r="30" fill="url(#ply)" opacity=".95"/>
+          <path d="M172 144v28l24-14-24-14z" fill="#0f1117"/>
+          <rect x="38" y="252" width="284" height="7" rx="3.5" fill="#2c3346"/>
+          <rect x="38" y="252" width="188" height="7" rx="3.5" fill="url(#ply)"/>
+          <rect x="38" y="272" width="120" height="8" rx="4" fill="#33405c"/>
+          <rect x="170" y="272" width="66" height="8" rx="4" fill="#2c3346"/>
+          <rect x="340" y="74" width="144" height="76" rx="10" fill="#222738" stroke="#2c3346"/>
+          <rect x="352" y="86" width="60" height="7" rx="3.5" fill="#ffb02e"/>
+          <rect x="352" y="102" width="112" height="6" rx="3" fill="#33405c"/>
+          <rect x="352" y="116" width="92" height="6" rx="3" fill="#33405c"/>
+          <rect x="352" y="132" width="70" height="6" rx="3" fill="#2c3346"/>
+          <rect x="340" y="162" width="144" height="40" rx="10" fill="#222738" stroke="#2c3346"/>
+          <rect x="352" y="174" width="48" height="6" rx="3" fill="#4dd6ff"/>
+          <rect x="410" y="174" width="58" height="6" rx="3" fill="#33405c"/>
+          <rect x="352" y="188" width="80" height="6" rx="3" fill="#33405c"/>
+          <rect x="340" y="214" width="144" height="40" rx="10" fill="#222738" stroke="#2c3346"/>
+          <rect x="352" y="226" width="48" height="6" rx="3" fill="#3ddc97"/>
+          <rect x="410" y="226" width="58" height="6" rx="3" fill="#33405c"/>
+          <rect x="352" y="240" width="80" height="6" rx="3" fill="#33405c"/>
+          <rect x="340" y="266" width="144" height="44" rx="10" fill="#222738" stroke="#2c3346"/>
+          <rect x="352" y="278" width="34" height="20" rx="4" fill="#33405c"/>
+          <rect x="394" y="280" width="74" height="6" rx="3" fill="#33405c"/>
+          <rect x="394" y="292" width="52" height="6" rx="3" fill="#2c3346"/>
+        </svg>
+        <div class="hero-badge b1"><span class="pin" aria-hidden="true"></span><b>《城市夜行》S2</b> 已更新 4 集</div>
+        <div class="hero-badge b2"><b>4.8</b> 社区高分 · 纪录片</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="layout">
+
+    <!-- 左侧频道索引 -->
+    <aside class="sidebar sidebar-left" aria-label="频道索引">
+      <div class="side-card">
+        <div class="side-title">内容频道</div>
+        <ul class="chan-list">
+          <li><a href="#categories">纪录片 <span class="cnt">218</span></a></li>
+          <li><a href="#categories">剧情短片 <span class="cnt">196</span></a></li>
+          <li><a href="#categories">综艺节目 <span class="cnt">142</span></a></li>
+          <li><a href="#categories">动画番剧 <span class="cnt">134</span></a></li>
+          <li><a href="#categories">访谈对话 <span class="cnt">108</span></a></li>
+          <li><a href="#categories">生活纪实 <span class="cnt">156</span></a></li>
+          <li><a href="#categories">知识科普 <span class="cnt">124</span></a></li>
+          <li><a href="#categories">音乐现场 <span class="cnt">96</span></a></li>
+          <li><a href="#categories">旅行影像 <span class="cnt">110</span></a></li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <div class="side-title">快速定位</div>
+        <ul class="chan-list">
+          <li><a href="#picks">本周精选</a></li>
+          <li><a href="#updates">最新更新</a></li>
+          <li><a href="#chart">热门榜单</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <div class="main">
+
+      <!-- 1 领域概览 -->
+      <section class="section" id="overview">
+        <div class="sec-head">
+          <h2>这个目录收录哪些内容</h2>
+          <span class="sub">先了解方向，再决定看什么</span>
+        </div>
+        <div class="overview">
+          <p><strong>twnk中国帅免费观看</strong>所指向的，是一个以中文语境为主的视频内容集合。它不局限于某一种体裁，而是把<strong>纪录片、剧情短片、综艺节目、动画番剧、访谈对话、生活纪实、知识科普、音乐现场、旅行影像</strong>九类方向放在同一个目录里归档。每一条目都标注时长区间、更新节奏、制作方、社区评分和一句具体的看点说明，让“要不要花两小时”这件事有依据可循。</p>
+          <p>目前最受关注的是三类：一是<strong>城市题材纪录片</strong>，如《城市夜行》《地铁末班》这类以具体地点为线索的系列；二是<strong>十分钟以内的剧情短片</strong>，多由独立团队制作，单集完整，适合碎片时间；三是<strong>长访谈</strong>，一期两小时，靠对话本身的密度取胜。综艺和动画番剧则以季播为主，更新节奏稳定，追更成本可预期。</p>
+          <p>值得留意的是，目录里约 <span class="hl">四成条目</span> 属于“低门槛入口型”：单集独立、不依赖前情、时长在 30 分钟以内。对于第一次接触这类内容的人，从这些条目进入，比直接挑战多季长片更容易建立判断力——你会更快知道自己偏爱的是<strong>叙事节奏</strong>、<strong>影像质感</strong>还是<strong>信息密度</strong>。</p>
+        </div>
+      </section>
+
+      <!-- 搜索提示 -->
+      <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+
+      <!-- 2 精选内容推荐 -->
+      <section class="section" id="picks">
+        <div class="sec-head">
+          <h2>精选条目推荐</h2>
+          <span class="sub">按社区评分与更新热度综合排序</span>
+        </div>
+        <div class="filter-bar" role="group" aria-label="按类型筛选精选条目">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="纪录片" aria-pressed="false">纪录片</button>
+          <button type="button" data-filter="剧情短片" aria-pressed="false">剧情短片</button>
+          <button type="button" data-filter="综艺节目" aria-pressed="false">综艺节目</button>
+          <button type="button" data-filter="动画番剧" aria-pressed="false">动画番剧</button>
+          <button type="button" data-filter="访谈对话" aria-pressed="false">访谈对话</button>
+          <button type="button" data-filter="生活纪实" aria-pressed="false">生活纪实</button>
+        </div>
+        <div class="card-grid" id="pickGrid">
+
+          <article class="card" data-type="纪录片" data-name="城市夜行 第二季">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/chengshi-yexing21/400/300" width="400" height="300" loading="lazy" alt="城市夜行第二季夜间街道纪录片封面">
+              <span class="type">纪录片</span><span class="score">4.8</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#updates">城市夜行 第二季</a></h3>
+              <p class="desc">跟随夜班出租车司机穿过六座城市，用一整夜的行车记录串起凌晨的街道、便利店与医院急诊。第二季把镜头交给了更多普通乘客。</p>
+              <div class="tag-row"><span class="tag">城市观察</span><span class="tag">夜班职业</span><span class="tag">系列纪录</span></div>
+              <div class="card-foot"><span>共 8 集 · 每集 42 分钟</span><span class="heat">热度 9.4</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="剧情短片" data-name="末班地铁的第七节车厢">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/moban-ditie17/400/300" width="400" height="300" loading="lazy" alt="末班地铁的第七节车厢短片封面">
+              <span class="type">剧情短片</span><span class="score">4.6</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#analysis">末班地铁的第七节车厢</a></h3>
+              <p class="desc">18 分钟单集完整故事：一名乘客在末班车上捡到一部持续响铃的手机，由此卷入一场陌生人之间的信任试探。对白极少，靠空间与声音推进。</p>
+              <div class="tag-row"><span class="tag">悬疑</span><span class="tag">单集独立</span><span class="tag">低成本</span></div>
+              <div class="card-foot"><span>18 分钟 · 已完结</span><span class="heat">热度 8.9</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="访谈对话" data-name="长桌对话 第 14 期">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/changzhuo-duihua14/400/300" width="400" height="300" loading="lazy" alt="长桌对话第十四期访谈现场画面">
+              <span class="type">访谈对话</span><span class="score">4.7</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#analysis">长桌对话 第 14 期</a></h3>
+              <p class="desc">两位从业二十年的剪辑师对谈，讨论“一场戏该在哪里剪断”。整期两小时几乎无剪辑保留停顿与争论，是了解幕后判断逻辑的少见材料。</p>
+              <div class="tag-row"><span class="tag">幕后</span><span class="tag">剪辑</span><span class="tag">长访谈</span></div>
+              <div class="card-foot"><span>126 分钟 · 单期</span><span class="heat">热度 8.6</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="综艺节目" data-name="开一间小店 第三季">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/kaiyi-jianxiaodian03/400/300" width="400" height="300" loading="lazy" alt="开一间小店第三季经营综艺封面">
+              <span class="type">综艺节目</span><span class="score">4.5</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#updates">开一间小店 第三季</a></h3>
+              <p class="desc">六位嘉宾在县城经营一家早餐铺三个月，从选址、进货到算账全部真实发生。看点是经营压力下的人际协作，而不是任务闯关。</p>
+              <div class="tag-row"><span class="tag">经营</span><span class="tag">慢综艺</span><span class="tag">季播</span></div>
+              <div class="card-foot"><span>每周五更新 · 已播 6 期</span><span class="heat">热度 8.8</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="动画番剧" data-name="雾港来信">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/wugang-laixin09/400/300" width="400" height="300" loading="lazy" alt="雾港来信动画番剧海报画面">
+              <span class="type">动画番剧</span><span class="score">4.6</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#analysis">雾港来信</a></h3>
+              <p class="desc">12 集季番，讲一座常年有雾的港口城市里，邮差替人送信时逐渐拼出一桩旧案。画风偏冷色，配乐克制，适合喜欢慢热叙事的观众。</p>
+              <div class="tag-row"><span class="tag">悬疑</span><span class="tag">季番</span><span class="tag">冷色调</span></div>
+              <div class="card-foot"><span>12 集 · 已完结</span><span class="heat">热度 8.4</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="生活纪实" data-name="一个人住的第三年">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/yigeren-zhu03/400/300" width="400" height="300" loading="lazy" alt="一个人住的第三年生活纪实封面">
+              <span class="type">生活纪实</span><span class="score">4.4</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#guide">一个人住的第三年</a></h3>
+              <p class="desc">连续拍摄一位普通上班族一整年的独居日常，从做饭、加班到搬家，几乎没有旁白。节奏慢，但细节扎实，可作为生活纪实的入门样本。</p>
+              <div class="tag-row"><span class="tag">独居</span><span class="tag">日常</span><span class="tag">无旁白</span></div>
+              <div class="card-foot"><span>10 集 · 每集 25 分钟</span><span class="heat">热度 8.1</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="纪录片" data-name="地铁末班">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/ditie-moban06/400/300" width="400" height="300" loading="lazy" alt="地铁末班城市交通纪录片封面">
+              <span class="type">纪录片</span><span class="score">4.5</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#chart">地铁末班</a></h3>
+              <p class="desc">以一条地铁线的末班车为固定机位，记录每晚 23:00 之后的乘客：代驾、护士、刚下班的厨师。单集 30 分钟，结构统一，适合连续观看。</p>
+              <div class="tag-row"><span class="tag">城市交通</span><span class="tag">夜归人</span><span class="tag">固定机位</span></div>
+              <div class="card-foot"><span>共 12 集 · 每集 30 分钟</span><span class="heat">热度 8.7</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="剧情短片" data-name="修表的人">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/xiubiao-deren12/400/300" width="400" height="300" loading="lazy" alt="修表的人剧情短片封面">
+              <span class="type">剧情短片</span><span class="score">4.7</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#analysis">修表的人</a></h3>
+              <p class="desc">24 分钟，一位老修表匠接到一只无法修复的表，却坚持要给客人一个说法。全片在一个不到十平米的铺面内完成，表演和光影是主要看点。</p>
+              <div class="tag-row"><span class="tag">单场景</span><span class="tag">表演驱动</span><span class="tag">现实题材</span></div>
+              <div class="card-foot"><span>24 分钟 · 已完结</span><span class="heat">热度 9.0</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="综艺节目" data-name="深夜食谈">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/shenye-shitan05/400/300" width="400" height="300" loading="lazy" alt="深夜食谈美食访谈综艺封面">
+              <span class="type">综艺节目</span><span class="score">4.3</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#comments">深夜食谈</a></h3>
+              <p class="desc">每期请一位普通职业者吃一顿夜宵并聊工作，厨师现场做菜。形式简单，胜在嘉宾选择跨度大，从急诊医生到长途货运司机都出现过。</p>
+              <div class="tag-row"><span class="tag">美食</span><span class="tag">职业访谈</span><span class="tag">周更</span></div>
+              <div class="card-foot"><span>每周三更新 · 已播 28 期</span><span class="heat">热度 7.9</span></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="empty-note" id="pickEmpty">没有符合该类型的条目，试试切换其他分类。</div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="section" id="updates">
+        <div class="sec-head">
+          <h2>最新更新与播出动态</h2>
+          <a class="sec-more" href="#chart">查看热度走势 →</a>
+        </div>
+        <ul class="update-list">
+          <li><span class="time">11-29</span><div class="info"><b><a href="#picks">城市夜行 第二季</a></b><p>第 4 集《凌晨四点的急诊走廊》已上线，本集转到医院场景。</p></div><span class="flag new">新集</span></li>
+          <li><span class="time">11-29</span><div class="info"><b><a href="#picks">开一间小店 第三季</a></b><p>第 6 期播出，早餐铺首次出现单日亏损，经营线开始转折。</p></div><span class="flag">已更新</span></li>
+          <li><span class="time">11-28</span><div class="info"><b><a href="#analysis">末班地铁的第七节车厢</a></b><p>导演评论音轨版上线，逐场解释声音设计思路。</p></div><span class="flag">加更</span></li>
+          <li><span class="time">11-28</span><div class="info"><b><a href="#picks">深夜食谈</a></b><p>第 28 期嘉宾为长途货运司机，拍摄地在城郊服务区。</p></div><span class="flag">已更新</span></li>
+          <li><span class="time">11-27</span><div class="info"><b><a href="#picks">雾港来信</a></b><p>全 12 集完结，制作方公布第二季立项但未定档期。</p></div><span class="flag">完结</span></li>
+          <li><span class="time">11-27</span><div class="info"><b><a href="#picks">地铁末班</a></b><p>第 9 集《换乘通道》上线，机位首次离开车厢。</p></div><span class="flag new">新集</span></li>
+          <li><span class="time">11-26</span><div class="info"><b><a href="#picks">长桌对话</a></b><p>第 15 期公布嘉宾为两位纪录片录音师，预计 12 月 2 日上线。</p></div><span class="flag live">预告</span></li>
+          <li><span class="time">11-26</span><div class="info"><b><a href="#picks">一个人住的第三年</a></b><p>第 7 集更新，本集记录搬家全过程，时长延长至 38 分钟。</p></div><span class="flag">已更新</span></li>
+          <li><span class="time">11-25</span><div class="info"><b><a href="#picks">修表的人</a></b><p>上线英文字幕版，导演携片参加短片展的消息同步公布。</p></div><span class="flag">版本</span></li>
+          <li><span class="time">11-25</span><div class="info"><b><a href="#chart">城市观察单元</a></b><p>新增 5 条城市题材条目，包含两部首播短片。</p></div><span class="flag new">新增</span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="section" id="categories">
+        <div class="sec-head">
+          <h2>按内容方向进入</h2>
+          <span class="sub">八个主要分类，名称即搜索词</span>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="#picks"><b>纪录片</b><span>城市观察 · 职业记录</span></a>
+          <a class="cat-item" href="#picks"><b>剧情短片</b><span>单集独立 · 十分钟级</span></a>
+          <a class="cat-item" href="#picks"><b>综艺节目</b><span>经营慢综 · 周更</span></a>
+          <a class="cat-item" href="#picks"><b>动画番剧</b><span>季番 · 冷色叙事</span></a>
+          <a class="cat-item" href="#analysis"><b>访谈对话</b><span>幕后 · 长谈</span></a>
+          <a class="cat-item" href="#picks"><b>生活纪实</b><span>独居 · 日常记录</span></a>
+          <a class="cat-item" href="#guide"><b>知识科普</b><span>原理解释 · 通识</span></a>
+          <a class="cat-item" href="#chart"><b>音乐现场</b><span>Live · 排练实况</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="section" id="analysis">
+        <div class="sec-head">
+          <h2>深度解析：三类内容怎么区分与选择</h2>
+          <span class="sub">以具体条目为例</span>
+        </div>
+        <div class="article">
+          <h3>纪录片与生活纪实的差别在哪里</h3>
+          <p>两者常被混为一谈，但制作目的不同。《城市夜行》《地铁末班》属于<strong>有明确选题的纪录片</strong>：拍摄前已确定“夜班交通”这一主题，机位、采访对象和剪辑结构都服务于这个命题，因此单集之间有明显的内在关联。</p>
+          <p>而《一个人住的第三年》更接近<strong>生活纪实</strong>：它不预设结论，用长时间跟拍换取真实片段，导演的工作更多在取舍而非建构。判断方法很直接——看完一集后，你记住的是一个<strong>论点</strong>，还是一段<strong>时间</strong>。前者是纪录片，后者是纪实。</p>
+
+          <h3>短片与季番的时间成本对比</h3>
+          <p>这是选择时最实际的维度。以目录中条目为例：</p>
+          <div class="cmp">
+            <div><b>剧情短片</b><span>《修表的人》24 分钟、《末班地铁的第七节车厢》18 分钟。单集完整，不依赖前情，随时可中断。</span></div>
+            <div><b>动画季番</b><span>《雾港来信》12 集，每集 24 分钟，累计约 4.8 小时。需要连续投入，前 3 集是叙事铺垫期。</span></div>
+            <div><b>适合场景</b><span>通勤、睡前、等待间隙，想在一段完整时间里获得一个闭合故事。</span></div>
+            <div><b>适合场景</b><span>周末整块时间，愿意接受慢热节奏并追完一条长线。</span></div>
+          </div>
+          <p>如果只是想判断自己是否喜欢某类叙事，从短片入手更划算：单集失败的成本只有二十分钟。反过来，如果已经确认偏好，季番的沉浸感是短片难以提供的。</p>
+
+          <h3>访谈与综艺的信息密度差异</h3>
+          <p>《长桌对话》这类长访谈，价值集中在<strong>具体判断</strong>上：两位剪辑师会为“这场戏该在哪个动作剪断”争论十几分钟，中间不剪掉停顿。这类内容的信息密度高，但需要观众主动跟进逻辑。</p>
+          <p>《开一间小店》《深夜食谈》则属于<strong>情境型内容</strong>：信息以事件形式出现，比如某天亏损多少、某位嘉宾说了什么。观看门槛低，但可复述的结论较少。一个实用的判断标准是——你是否愿意在看的过程中暂停、回看某一段。愿意，说明你要的是密度；不愿意，说明你要的是陪伴感。</p>
+
+          <blockquote class="quote">
+            纪录片导演在《城市夜行》映后谈中说：“我们拍了四十多个夜晚，最后用上的不到十分之一。剩下那些不是不好，是它们不属于这个故事。”
+            <cite>——《城市夜行》第二季映后交流记录</cite>
+          </blockquote>
+
+          <h3>评分该怎么看</h3>
+          <ul>
+            <li><strong>4.8 以上</strong>：通常是制作完成度高、结构清晰的作品，如《城市夜行》第二季。适合作为入门首选。</li>
+            <li><strong>4.5—4.7</strong>：《修表的人》《长桌对话》在此区间，特点是某一维度突出，但受众面相对窄。</li>
+            <li><strong>4.3—4.4</strong>：《深夜食谈》《一个人住的第三年》属慢节奏内容，评分受题材偏好影响大，参考价值需结合自身口味。</li>
+          </ul>
+          <p>需要注意，社区评分反映的是看过的人的判断，样本量差异会影响可比性。单集短片往往评分偏高，因为点开的人本身就对该类型有兴趣。</p>
+        </div>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="section" id="guide">
+        <div class="sec-head">
+          <h2>观看路径：从哪一部开始</h2>
+          <span class="sub">按投入时间与耐受度分四步</span>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="num">1</span><div><h3>先看一集独立短片</h3><p>推荐《修表的人》或《末班地铁的第七节车厢》。单集完整，二十分钟内能判断自己是否吃这一类叙事。</p></div></div>
+          <div class="step"><span class="num">2</span><div><h3>再进一部城市纪录片</h3><p>《地铁末班》单集 30 分钟、结构统一，随便挑一集都不会看不懂。适合确认自己能否接受纪实节奏。</p></div></div>
+          <div class="step"><span class="num">3</span><div><h3>尝试长访谈或慢综艺</h3><p>如果前两步都觉得顺，可以看《长桌对话》第 14 期，测试自己对高密度对话的耐受度。</p></div></div>
+          <div class="step"><span class="num">4</span><div><h3>最后追一部季播</h3><p>《雾港来信》或《开一间小店》第三季。此时你已经知道自己在意节奏还是氛围，追更时不容易半途放弃。</p></div></div>
+        </div>
+        <div class="overview" style="margin-top:16px">
+          <p>判断一个条目值不值得投入，可以看三个信号：<strong>更新是否稳定</strong>（周更比不定期更可靠）、<strong>单集是否独立</strong>（独立则容错率高）、<strong>看点描述是否具体</strong>（写“讲一位修表匠接到无法修复的表”比写“感人故事”更可信）。三条里满足两条，通常不会踩空。</p>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="section" id="faq">
+        <div class="sec-head">
+          <h2>常见问答</h2>
+          <span class="sub">6 个高频问题</span>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>城市题材纪录片一般多久更新一次？</summary>
+            <div class="ans">以目录中的《城市夜行》第二季为例，采用周更，每周六上线一集，全季 8 集。《地铁末班》则是双周更，节奏更慢但单集更长。判断更新是否可靠，可以看制作方是否在开播前公布完整排期。</div>
+          </details>
+          <details>
+            <summary>剧情短片和动画番剧有什么区别，我该先看哪个？</summary>
+            <div class="ans">主要差别在时间投入与叙事完整性。短片如《修表的人》24 分钟一集讲完一个故事，不依赖前情；季番如《雾港来信》需要 12 集累积，前 3 集属于铺垫期。第一次接触建议先从短片开始，确认口味后再进入季播。</div>
+          </details>
+          <details>
+            <summary>第一次接触这类内容，从哪个条目开始看比较好？</summary>
+            <div class="ans">推荐从《地铁末班》任选一集开始。它单集结构统一、30 分钟长度适中，且不要求连续观看。如果更偏好剧情，则选《修表的人》，单场景、表演驱动，二十分钟内能判断自己是否喜欢这类表达。</div>
+          </details>
+          <details>
+            <summary>社区评分 4.5 和 4.8 的条目，实际差距在哪？</summary>
+            <div class="ans">通常差在制作完成度和受众广度。4.8 左右的作品如《城市夜行》第二季，结构完整、主题清晰，多数观众都能进入；4.5 的作品往往某一维度突出但受众较窄，比如《深夜食谈》胜在嘉宾选择，形式上并不精致。评分低不代表不好，只代表更挑观众。</div>
+          </details>
+          <details>
+            <summary>长访谈动辄两小时，怎么判断值不值得看？</summary>
+            <div class="ans">看嘉宾是否属于同一工种。同工种对话会进入具体细节，比如两位剪辑师讨论剪点选择；跨行业对话容易停留在感受层面。另外可以看是否保留停顿与争论——保留得越多，通常信息密度越高。</div>
+          </details>
+          <details>
+            <summary>慢综艺和经营类综艺的评判标准通常是什么？</summary>
+            <div class="ans">经营类看真实压力是否被保留，比如《开一间小店》第三季第 6 期出现单日亏损，节目没有回避；慢综艺则看情境是否自然，强行设置任务会破坏节奏。两者的共同底线是：事件要真实发生，而不是按剧本推进。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="section" id="comments">
+        <div class="sec-head">
+          <h2>社区评论</h2>
+          <span class="sub">16 条近期留言</span>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#ff5c4d">林</span><span class="who">林间慢跑</span><span class="when">2 小时前</span></div><p>《城市夜行》第二季第 4 集转到急诊走廊，比第一季更沉。喜欢它不配煽情音乐这一点，<span class="on">留白做得很好</span>。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#4dd6ff">陈</span><span class="who">陈小满</span><span class="when">4 小时前</span></div><p>《修表的人》看完有点闷，但确实是好片子。单场景撑 24 分钟不容易，靠演员眼神在推进。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#ffb02e">赵</span><span class="who">赵四喜</span><span class="when">6 小时前</span></div><p>《开一间小店》第三季第 6 期终于亏钱了，前面几期太顺反而假。这才是经营综艺该有的样子。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#3ddc97">周</span><span class="who">周未眠</span><span class="when">8 小时前</span></div><p>《雾港来信》结局有点赶，第 11、12 集信息量太大。整体还是喜欢，冷色调看久了很舒服。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#a78bfa">吴</span><span class="who">吴三分</span><span class="when">10 小时前</span></div><p>《长桌对话》第 14 期听了两遍。剪辑师讲“该在哪里剪断”那段，对写东西也有用。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#f472b6">郑</span><span class="who">郑一鸣</span><span class="when">12 小时前</span></div><p>《地铁末班》第 9 集机位离开车厢之后节奏有点散，还是喜欢前面固定在车厢里的那几集。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#38bdf8">孙</span><span class="who">孙小舟</span><span class="when">昨天</span></div><p>《一个人住的第三年》第 7 集搬到 38 分钟，感觉有点拖。前面的节奏更紧凑。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#fb923c">何</span><span class="who">何以为家</span><span class="when">昨天</span></div><p>《末班地铁的第七节车厢》声音设计是真的强，戴耳机看完全是另一种感受。<span class="on">建议不要外放</span>。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#22d3ee">黄</span><span class="who">黄昏巴士</span><span class="when">昨天</span></div><p>《深夜食谈》嘉宾选择跨度大是优点，但厨师做菜的镜头太多了，聊工作的时间被压缩。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#c084fc">徐</span><span class="who">徐慢半拍</span><span class="when">2 天前</span></div><p>按观看路径从《修表的人》开始，然后看了《地铁末班》，确实顺手。以前直接追季番总是半途弃。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#f87171">马</span><span class="who">马路边边</span><span class="when">2 天前</span></div><p>觉得评分偏高了，《城市夜行》第二季第 2 集其实有点重复第一季的套路。4.8 我给不到。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#4ade80">朱</span><span class="who">朱砂痣</span><span class="when">2 天前</span></div><p>《长桌对话》第 15 期预告是录音师，很期待。这个工种几乎没人拍。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#facc15">钱</span><span class="who">钱多多</span><span class="when">3 天前</span></div><p>《雾港来信》的配乐真的克制，全片几乎没有满编弦乐，反而更抓人。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#818cf8">胡</span><span class="who">胡桃夹子</span><span class="when">3 天前</span></div><p>《开一间小店》第三季选址在县城是对的，比前两季在大城市更有生活感。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#fca5a5">郭</span><span class="who">郭外斜</span><span class="when">3 天前</span></div><p>《地铁末班》第 5 集那位护士的段落看哭了，但她自己很平静，这种反差很难得。</p></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#5eead4">罗</span><span class="who">罗盘指针</span><span class="when">4 天前</span></div><p>建议《修表的人》出个幕后花絮，想知道十平米铺面是怎么布光的。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="section" id="news">
+        <div class="sec-head">
+          <h2>相关资讯</h2>
+          <span class="sub">近一周内容动态</span>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-chengshi29/600/400" width="600" height="400" loading="lazy" alt="城市题材纪录片新片单公布现场">
+            <div class="nbody">
+              <h3><a href="#updates">城市观察单元新增 5 条条目，两部首播短片入选</a></h3>
+              <p>新收录的条目均以具体街区为线索，其中两部为首次公开的独立制作，单集时长在 20 分钟以内。</p>
+              <span class="date">2026-11-25</span>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-duanpian18/600/400" width="600" height="400" loading="lazy" alt="独立短片展映活动放映现场">
+            <div class="nbody">
+              <h3><a href="#picks">《修表的人》确认参加冬季短片展，将放映导演剪辑版</a></h3>
+              <p>导演剪辑版比上线版本长约 6 分钟，主要补充了修表铺外的街道空镜，制作方称不改变主线。</p>
+              <span class="date">2026-11-25</span>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-jifan27/600/400" width="600" height="400" loading="lazy" alt="动画番剧雾港来信完结宣传画面">
+            <div class="nbody">
+              <h3><a href="#analysis">《雾港来信》完结，制作方公布第二季立项</a></h3>
+              <p>全 12 集完结后，制作方确认第二季已进入前期，但未公布档期与集数，配音阵容预计保留。</p>
+              <span class="date">2026-11-27</span>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-manzong15/600/400" width="600" height="400" loading="lazy" alt="慢综艺经营类节目录制现场">
+            <div class="nbody">
+              <h3><a href="#picks">经营类慢综艺热度回升，第三季度新增 4 档同类节目</a></h3>
+              <p>观众对“真实经营压力”的关注度上升，新节目普遍延长拍摄周期，减少任务设计。</p>
+              <span class="date">2026-11-24</span>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-fangtan22/600/400" width="600" height="400" loading="lazy" alt="长访谈节目录制现场灯光与桌椅">
+            <div class="nbody">
+              <h3><a href="#picks">《长桌对话》第 15 期嘉宾定为两位纪录片录音师</a></h3>
+              <p>节目组称本期将讨论现场收音与后期混音的取舍，预计 12 月 2 日上线，时长接近两小时。</p>
+              <span class="date">2026-11-26</span>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-pingfen11/600/400" width="600" height="400" loading="lazy" alt="社区评分页面与讨论区示意">
+            <div class="nbody">
+              <h3><a href="#chart">社区评分规则调整：短片与季番分开统计</a></h3>
+              <p>因样本量与观看门槛差异明显，即日起短片类与季播类评分分别展示，历史数据保留不变。</p>
+              <span class="date">2026-11-23</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="section" id="related">
+        <div class="sec-head">
+          <h2>相关推荐方向</h2>
+          <span class="sub">延伸条目与类型索引</span>
+        </div>
+        <div class="rec-cloud">
+          <a href="#picks">夜班职业纪录片</a>
+          <a href="#picks">单场景剧情短片</a>
+          <a href="#picks">县城经营慢综艺</a>
+          <a href="#analysis">幕后工种长访谈</a>
+          <a href="#picks">冷色调悬疑季番</a>
+          <a href="#guide">独居生活纪实</a>
+          <a href="#chart">固定机位城市影像</a>
+          <a href="#picks">十分钟以内独立短片</a>
+        </div>
+      </section>
+
+      <!-- 11 热门榜单 -->
+      <section class="section" id="chart">
+        <div class="sec-head">
+          <h2>本周热门榜单</h2>
+          <span class="sub">按社区热度值排序</span>
+        </div>
+        <div class="chart">
+          <div class="chart-row head"><span>#</span><span>条目名称</span><span>类型</span><span>趋势</span><span>热度</span></div>
+          <div class="chart-row"><span class="rk">1</span><a class="nm" href="#picks">城市夜行 第二季</a><span class="tp">纪录片</span><span class="up">▲ 2</span><span class="sc">9.4</span></div>
+          <div class="chart-row"><span class="rk">2</span><a class="nm" href="#picks">修表的人</a><span class="tp">剧情短片</span><span class="up">▲ 5</span><span class="sc">9.0</span></div>
+          <div class="chart-row"><span class="rk">3</span><a class="nm" href="#picks">开一间小店 第三季</a><span class="tp">综艺节目</span><span class="up">—</span><span class="sc">8.8</span></div>
+          <div class="chart-row"><span class="rk">4</span><a class="nm" href="#picks">地铁末班</a><span class="tp">纪录片</span><span class="up">▲ 1</span><span class="sc">8.7</span></div>
+          <div class="chart-row"><span class="rk">5</span><a class="nm" href="#picks">末班地铁的第七节车厢</a><span class="tp">剧情短片</span><span class="up">▼ 2</span><span class="sc">8.9</span></div>
+          <div class="chart-row"><span class="rk">6</span><a class="nm" href="#picks">长桌对话 第 14 期</a><span class="tp">访谈对话</span><span class="up">▲ 3</span><span class="sc">8.6</span></div>
+          <div class="chart-row"><span class="rk">7</span><a class="nm" href="#picks">雾港来信</a><span class="tp">动画番剧</span><span class="up">▼ 1</span><span class="sc">8.4</span></div>
+          <div class="chart-row"><span class="rk">8</span><a class="nm" href="#picks">一个人住的第三年</a><span class="tp">生活纪实</span><span class="up">▲ 2</span><span class="sc">8.1</span></div>
+          <div class="chart-row"><span class="rk">9</span><a class="nm" href="#picks">深夜食谈</a><span class="tp">综艺节目</span><span class="up">▼ 3</span><span class="sc">7.9</span></div>
+        </div>
+
+        <div class="sec-head" style="margin-top:34px">
+          <h2>条目时间线</h2>
+          <span class="sub">近一周上线与完结</span>
+        </div>
+        <div class="timeline">
+          <div class="tl"><span>11 月 29 日</span><b>《城市夜行》第二季 第 4 集上线</b><p>本集场景从车厢转到急诊走廊，主题仍围绕夜班工作者。</p></div>
+          <div class="tl"><span>11 月 28 日</span><b>《末班地铁的第七节车厢》评论音轨版上线</b><p>导演逐场解释声音设计，全长比正片多 22 分钟。</p></div>
+          <div class="tl"><span>11 月 27 日</span><b>《雾港来信》全 12 集完结</b><p>制作方同步公布第二季立项，未定档期。</p></div>
+          <div class="tl"><span>11 月 25 日</span><b>城市观察单元新增 5 条条目</b><p>含两部首次公开的独立短片，单集均在 20 分钟以内。</p></div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- 右侧辅助栏 -->
+    <aside class="sidebar" aria-label="辅助信息">
+      <div class="side-card">
+        <div class="side-title">正在热议</div>
+        <ol class="hot-list">
+          <li><a href="#picks">城市夜行 第二季</a></li>
+          <li><a href="#picks">修表的人</a></li>
+          <li><a href="#picks">开一间小店 第三季</a></li>
+          <li><a href="#picks">地铁末班</a></li>
+          <li><a href="#picks">长桌对话 第 14 期</a></li>
+          <li><a href="#picks">雾港来信</a></li>
+          <li><a href="#picks">深夜食谈</a></li>
+        </ol>
+      </div>
+      <div class="side-card">
+        <div class="side-title">本周数据</div>
+        <ul class="chan-list">
+          <li><a href="#updates">新增条目 <span class="cnt">36</span></a></li>
+          <li><a href="#updates">完结条目 <span class="cnt">7</span></a></li>
+          <li><a href="#comments">新增评论 <span class="cnt">412</span></a></li>
+          <li><a href="#news">资讯更新 <span class="cnt">6</span></a></li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <div class="side-title">观看提示</div>
+        <p class="side-note">条目信息含时长、更新节奏与社区评分，均为目录整理结果。评分来自看过条目的观众，样本量不同，横向比较时需留意。</p>
+      </div>
+    </aside>
+
+  </div>
+</main>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="36" height="36" rx="11" fill="#ff5c4d"/>
+            <path d="M16 13.5v13l11-6.5-11-6.5z" fill="#0f1117"/>
+          </svg>
+          <span class="brand-text">twnk中国帅免费观看<span>VIDEO · 中文视频目录</span></span>
+        </a>
+        <p>以条目为单位整理中文视频内容，覆盖纪录片、剧情短片、综艺、动画、访谈、生活纪实等方向，为每一次观看提供可比较的依据。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#categories">纪录片</a></li>
+          <li><a href="#categories">剧情短片</a></li>
+          <li><a href="#categories">综艺节目</a></li>
+          <li><a href="#categories">动画番剧</a></li>
+          <li><a href="#categories">访谈对话</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>发现内容</h4>
+        <ul>
+          <li><a href="#picks">精选条目</a></li>
+          <li><a href="#updates">最新更新</a></li>
+          <li><a href="#chart">热门榜单</a></li>
+          <li><a href="#related">相关推荐</a></li>
+          <li><a href="#news">相关资讯</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#guide">观看路径</a></li>
+          <li><a href="#analysis">评分说明</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#comments">社区评论</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="disclaimer">本站为视频内容目录整理页面，条目名称、评分为社区整理与示例信息，版权归各内容制作方所有。页面不提供在线播放与下载能力。</span>
+      <span>© 2026 twnk中国帅免费观看 · 目录整理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端菜单 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('navMain');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 740){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 精选条目类型筛选 */
+  var filterBar = document.querySelector('.filter-bar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var emptyNote = document.getElementById('pickEmpty');
+  function applyFilter(type){
+    var shown = 0;
+    cards.forEach(function(c){
+      var ok = (type === 'all') || (c.getAttribute('data-type') === type);
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+  if(filterBar){
+    filterBar.addEventListener('click', function(e){
+      var btn = e.target.closest('button[data-filter]');
+      if(!btn) return;
+      filterBar.querySelectorAll('button').forEach(function(b){
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      applyFilter(btn.getAttribute('data-filter'));
+    });
+  }
+
+  /* 站内搜索：在精选条目与更新列表中查找 */
+  var input = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('searchHint');
+  function doSearch(){
+    var q = (input.value || '').trim().toLowerCase();
+    if(!q){
+      hint.classList.remove('show');
+      cards.forEach(function(c){ c.style.display = ''; });
+      emptyNote.classList.remove('show');
+      applyFilter(filterBar ? (filterBar.querySelector('button[aria-pressed="true"]') || {}).getAttribute?.('data-filter') || 'all' : 'all');
+      return;
+    }
+    var hits = 0;
+    cards.forEach(function(c){
+      var text = (c.textContent || '').toLowerCase();
+      var ok = text.indexOf(q) !== -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) hits++;
+    });
+    hint.textContent = '搜索「' + input.value.trim() + '」命中 ' + hits + ' 个精选条目' + (hits ? '，已在下方高亮筛选。' : '，可尝试“纪录片”“短片”“访谈”等关键词。');
+    hint.classList.add('show');
+    emptyNote.classList.toggle('show', hits === 0);
+    var target = document.getElementById('picks');
+    if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(input){
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    input.addEventListener('input', function(){
+      if(!input.value.trim()){ doSearch(); }
+    });
+  }
+
+  /* 收藏夹入口：无后端，给出轻提示 */
+  var favBtn = document.getElementById('favBtn');
+  if(favBtn){
+    favBtn.addEventListener('click', function(){
+      hint.textContent = '收藏夹功能需登录后使用，当前未开放账号体系。';
+      hint.classList.add('show');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+                </html>
